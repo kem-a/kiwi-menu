@@ -93,5 +93,10 @@
     "idx": 18,
     "title": "Framework",
     "path": "/icons/framework-icon-symbolic.svg"
+  },
+  {
+    "idx": 19,
+    "title": "Vanilla OS",
+    "path": "/icons/vanilla-os-icon-symbolic.svg"
   }
 ]
